@@ -1,6 +1,6 @@
 # LPC 26
 
-1. Two threads, one file. Nobody violates a lock order, because only one of the two blocking objects is a lock. I will describe it more in later slide's diagram.
+1. Two contexts. Nobody violates a lock order, because only one of the two blocking objects is a lock. I will describe it more in later slide's diagram.
 
 2. Lockdep sees only ni_lock; the other half of the cycle is a page flag with no lockdep annotation. Tetsuo’s summary in the thread: "Since no lockdep annotation is used for example, PG_locked bit, this deadlock cannot be detected by lockdep"
 
